@@ -45,7 +45,7 @@ export default function PricingPage({ content }: { content: Content }) {
         </header>
 
         {plansSection ? (
-          <section className="pricing-plans">
+          <section className="pricing-plans" id={plansSection.id}>
             <h2>{plansSection.title}</h2>
             <p className="pricing-plans-body">{plansSection.body}</p>
             <div className="pricing-cards">
@@ -71,7 +71,7 @@ export default function PricingPage({ content }: { content: Content }) {
         ) : null}
 
         {comparison && comparison.table ? (
-          <section className="pricing-comparison">
+          <section className="pricing-comparison" id={comparison.id}>
             <h2>{comparison.title}</h2>
             <p className="pricing-comparison-body">{comparison.body}</p>
             <table className="pricing-table">
@@ -119,7 +119,7 @@ export default function PricingPage({ content }: { content: Content }) {
               {(content.faq ?? []).map((item) => (
                 <details key={item.question} className="pricing-faq-item">
                   <summary>{item.question}</summary>
-                  <p>{item.answer}</p>
+                  <p>{renderCopy(item.answer)}</p>
                 </details>
               ))}
             </div>
