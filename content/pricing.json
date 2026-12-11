@@ -1,0 +1,237 @@
+{
+  "title": "Speech to Text Pricing — Free Dictation & Paid Minutes",
+  "description": "Free voice dictation with no sign-up. Paid plans buy cloud minutes to transcribe audio and video files — every plan, its price and its minutes in one place.",
+  "h1": "Speech to Text pricing — free dictation, paid cloud minutes",
+  "heroText": "Speech to Text is for people who talk faster than they type: writers, students, note-takers, and anyone with audio or video they need as text. Voice dictation is free and runs on your device with no sign-up and no count. To [transcribe audio and video files](/transcribe/), you buy cloud minutes — the plans below are the only way to buy them, and the free tool on the [home page](/) needs no account.",
+  "ctas": [
+    {
+      "label": "Start Pro",
+      "href": "/pricing/",
+      "primary": true,
+      "action": "checkout",
+      "product": "pro",
+      "provider": "stripe"
+    },
+    {
+      "label": "Try free dictation",
+      "href": "/",
+      "primary": false
+    },
+    {
+      "label": "Start Pro yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro-yearly",
+      "provider": "stripe"
+    },
+    {
+      "label": "Start Studio",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio",
+      "provider": "stripe"
+    },
+    {
+      "label": "Start Studio yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "studio-yearly",
+      "provider": "stripe"
+    },
+    {
+      "label": "Buy the 120-minute pass",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "120-minute-pass",
+      "provider": "stripe"
+    },
+    {
+      "label": "Start free dictation",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "The plans",
+      "body": "One card per plan. The price is what you pay today; the comparison below holds only what separates them.",
+      "items": [
+        {
+          "title": "Free — for trying dictation",
+          "body": "$0, no sign-up, no count. Live dictation streams into an editable box on your device and nothing is uploaded; copy your text in one click. Start free dictation."
+        },
+        {
+          "title": "Pro — for regular file transcription",
+          "body": "$4.99 a month for new customers, then $9 a month. 400 cloud minutes a month. Every file and video comes back as editable text — video subtitles you can copy and correct. Uploads are handled as the [privacy policy](/privacy/) describes. Start Pro."
+        },
+        {
+          "title": "Pro yearly — the same plan, billed once",
+          "body": "$7.50 a month, billed $90 yearly — save 17% against the monthly plan. 400 cloud minutes a month, resetting each month. Everything Pro gives, paid once a year. Start Pro yearly."
+        },
+        {
+          "title": "Studio — for heavy monthly volume",
+          "body": "$19 a month. 900 cloud minutes a month — more than twice Pro's allowance for long interviews, lectures and podcasts. The same editable text and video subtitles. Start Studio."
+        },
+        {
+          "title": "Studio yearly — heavy volume, billed once",
+          "body": "$15.83 a month, billed $190 yearly — save 17% against the monthly plan. 900 cloud minutes a month, resetting each month. Start Studio yearly."
+        },
+        {
+          "title": "120-Minute Pass — for one project this month",
+          "body": "$3.99 once, lasting 31 days. 120 cloud minutes over those 31 days. No subscription and no renewal — it ends when the 31 days do. Buy the pass."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "The cards carry each plan's price and minutes. This table holds only what separates them: whether you need an account, when minutes reset, and what happens when you cancel. Full cancellation and refund terms are on the [refund page](/refund/).",
+      "table": {
+        "caption": "What separates the plans",
+        "columns": [
+          "Free",
+          "Pro",
+          "Pro (yearly)",
+          "Studio",
+          "Studio (yearly)",
+          "120-Minute Pass"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Not needed",
+              "Comes with buying",
+              "Comes with buying",
+              "Comes with buying",
+              "Comes with buying",
+              "Comes with buying"
+            ],
+            "status": "working",
+            "recordKey": "plan-sign-in",
+            "observedAt": "2026-12-06"
+          },
+          {
+            "cells": [
+              "No count — dictation is free",
+              "Each month",
+              "Each month",
+              "Each month",
+              "Each month",
+              "120 minutes over 31 days"
+            ],
+            "status": "working",
+            "recordKey": "plan-minutes-reset",
+            "observedAt": "2026-12-06"
+          },
+          {
+            "cells": [
+              "No plan to cancel",
+              "Yes",
+              "Yes",
+              "Yes",
+              "Yes",
+              "No renewal — it ends after 31 days"
+            ],
+            "status": "working",
+            "recordKey": "plan-cancel",
+            "observedAt": "2026-12-06"
+          }
+        ],
+        "lastCheckedAt": "2026-12-06"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Answers to the questions buyers ask most about billing, cancellation and refunds. Each answer is short, and nothing here repeats a card."
+    },
+    {
+      "id": "trust",
+      "title": "Checkout",
+      "body": "Secure checkout. Cancel anytime."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does a cloud minute cover?",
+      "answer": "One minute of audio or video. A ten-minute interview uses ten minutes; a sixty-minute lecture uses sixty. Dictation on your device is free and uses no minutes at all."
+    },
+    {
+      "question": "Are any cloud minutes free?",
+      "answer": "No. Free dictation runs entirely on your device with no sign-up and no count, so it uses no minutes. Cloud minutes are sold on the paid plans only — there is no free trial, taste or credit."
+    },
+    {
+      "question": "How do I cancel?",
+      "answer": "Subscriptions cancel anytime, and your minutes stay until the end of the paid period. The 120-minute pass has no renewal — it simply ends after 31 days. See the [refund page](/refund/) for the full terms."
+    },
+    {
+      "question": "What happens when my minutes run out?",
+      "answer": "The tool says so honestly: this month's allowance is used. Your minutes reset with the next billing cycle, or you add the pass or move to a larger plan. The free dictation tool keeps working either way."
+    },
+    {
+      "question": "Do yearly plans bill once?",
+      "answer": "Yes. A yearly plan is billed once a year, and its minutes reset each month for the whole year. You can cancel anytime."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Speech to Text",
+        "description": "Free voice dictation online, plus paid cloud minutes to transcribe audio and video files.",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does a cloud minute cover?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "One minute of audio or video. A ten-minute interview uses ten minutes; a sixty-minute lecture uses sixty. Dictation on your device is free and uses no minutes at all."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are any cloud minutes free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Free dictation runs entirely on your device with no sign-up and no count, so it uses no minutes. Cloud minutes are sold on the paid plans only — there is no free trial, taste or credit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I cancel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Subscriptions cancel anytime, and your minutes stay until the end of the paid period. The 120-minute pass has no renewal — it simply ends after 31 days. See the refund page for the full terms."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens when my minutes run out?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The tool says so honestly: this month's allowance is used. Your minutes reset with the next billing cycle, or you add the pass or move to a larger plan. The free dictation tool keeps working either way."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do yearly plans bill once?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. A yearly plan is billed once a year, and its minutes reset each month for the whole year. You can cancel anytime."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

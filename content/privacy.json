@@ -1,0 +1,35 @@
+{
+  "title": "Speech to Text — Privacy Policy",
+  "description": "Free dictation runs on your device and uploads nothing. Cloud transcription sends your file to our server and keeps it at most 7 days.",
+  "h1": "Privacy at Speech to Text",
+  "heroText": "Speech to Text collects almost nothing. Live dictation runs on your device and uploads nothing. Cloud transcription sends your file to the site's server and keeps it at most 7 days. The few [cookies](/cookies/) are named on their own page, and what we ask of you is on the [terms page](/terms/).",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "free-lane",
+      "title": "Dictation is made on your device",
+      "body": "When you press the mic, your browser turns your speech into text on your own machine. The audio never leaves your device, no account is needed, and live transcription sends us nothing at all."
+    },
+    {
+      "id": "cloud-lane",
+      "title": "File and video transcription",
+      "body": "Each cloud minute sends your uploaded file to the site's server, which returns editable text. Uploads are kept at most 7 days unless you switch that off; nothing else is stored from the job itself."
+    },
+    {
+      "id": "messages",
+      "title": "Messages and deletion requests",
+      "body": "The contact form stores what you write so we can answer you. A deletion request reaches the same person who runs the site — write through the [contact page](/contact/) and say which data and what you want done."
+    },
+    {
+      "id": "cookies-note",
+      "title": "Cookies",
+      "body": "Cookies are few and each is named on the [cookies page](/cookies/). Nothing here tracks you across other sites."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy at Speech to Text",
+    "url": "https://site.example/privacy/"
+  }
+}

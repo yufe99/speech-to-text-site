@@ -1,0 +1,43 @@
+{
+  "title": "Contact Speech to Text",
+  "description": "Write to the owner of Speech to Text about a result that looks wrong, a missing feature, billing, or a privacy request. Say what to look at.",
+  "h1": "Contact Speech to Text",
+  "heroText": "Speech to Text is an independent site run by its owner, and one person reads every message. Write through the form below about how the [dictation tool](/) behaved, what a plan charged you, or what data we hold — say what to look at, and we will look. Messages are answered in the order they arrive.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What visitors write about",
+      "body": "One place per kind of message, with what to include for each.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Say what you spoke or uploaded, what the tool gave you, and what you expected instead — for example the wording Google Docs voice typing gave you for the same words."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Name the tool you expected it in and what you were doing when it was missing, so we can see the gap you saw."
+        },
+        {
+          "title": "A paid plan or billing question",
+          "body": "Say which plan, which charge, and what you expected to happen. Plan details are on the [pricing page](/pricing/)."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Say which data and what you want done with it. What we collect and how long we keep it is on the [privacy page](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "cannot-help",
+      "title": "What this site cannot help with",
+      "body": "Recordings behind another service's sign-in, paid minutes given free, and prices changed on request. Plans and prices are fixed on the [pricing page](/pricing/), and refunds follow the [refund page](/refund/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact Speech to Text",
+    "url": "https://site.example/contact/"
+  }
+}

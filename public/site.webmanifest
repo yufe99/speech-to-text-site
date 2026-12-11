@@ -1,0 +1,16 @@
+{
+  "name": "Speech to Text",
+  "short_name": "Speech to Text",
+  "description": "Speak and get paste-ready text instantly — free dictation in your browser, no signup, no upload. Transcribe audio and video files with paid transcription minutes.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f6f5f1",
+  "theme_color": "#f6f5f1",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,1409 @@
+{
+  "title": "Speech to Text — Free Voice Dictation Online",
+  "description": "Speak and get paste-ready text instantly — free dictation in your browser, no signup, no upload. Transcribe audio and video files with paid transcription minutes.",
+  "brandName": "Speech to Text",
+  "domain": "speech-to-text.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Speech to Text — Free Voice Dictation Online",
+    "description": "Speak and get paste-ready text instantly — free dictation in your browser, no signup, no upload. Transcribe audio and video files with paid transcription minutes.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Home",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "db67d2f088d142bf6960948492bb5851958c109745573a2fdf595429ece1e35f",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:0d8b7504d9ff4ab4b0f8995cdddc096842c5332753f6ecd0efb9b2a5bce713eb",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  },
+  {
+    "path": "/transcribe/",
+    "contentKey": "transcribe",
+    "title": "Transcribe Audio to Text — File & Video Transcription",
+    "description": "Upload an audio or video file and get an editable transcript with timestamps. Paid transcription minutes — no monthly subscription lock-in.",
+    "index": true,
+    "canonical": "/transcribe/",
+    "navLabel": "Transcribe",
+    "role": "tool",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/transcribe/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "b3635762d5a3c092d8658f73c17c112e564a98174a2a53f7a8cb00d96aa11b57",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:9f26351a219913f09896ed94fbfb54e9c35f0a1ecc6b0c3ce7f90153cb9f2fd0",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Speech to Text Pricing — Free Dictation & Paid Minutes",
+    "description": "Free voice dictation with no sign-up. Paid plans buy cloud minutes to transcribe audio and video files — every plan, its price and its minutes in one place.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "bc2e5f37d1c004b7f02acd8eee2e6be40aa5289885167ec647b2829dd00eb130",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:e8a3792d98fa9145eced880fb068f669bfc6ed990e63af97f7a7e3d87024c6bd",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Speech to Text",
+    "description": "Write to the owner of Speech to Text about a result that looks wrong, a missing feature, billing, or a privacy request. Say what to look at.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact Speech to Text",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "209e5b3ef22a7cf8dcbc9887194299f1345b94ecd985ee80543ae1891bca5131",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:cc5bb69b7002c363ae1ae63efbcb1a3e026290201d993afffce3e05e863f5593",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Speech to Text — Privacy Policy",
+    "description": "Free dictation runs on your device and uploads nothing. Cloud transcription sends your file to our server and keeps it at most 7 days.",
+    "index": true,
+    "canonical": "/privacy/",
+    "navLabel": "Speech to Text — Privacy Policy",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "e6a5ee7d29ab96b7f22a6551aaf13033c4bc2c4ca372843c126ba1c37dc30988",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:d7a6b0b8556b504369a19af4df75a230ccca8b869ba0c2a7bbe60ffc5ad26ec4",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Speech to Text — Terms of Use",
+    "description": "How to use Speech to Text: free dictation on your device, paid cloud minutes for files, and what we ask of you.",
+    "index": true,
+    "canonical": "/terms/",
+    "navLabel": "Speech to Text — Terms of Use",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "0dcea5ba2bf6d626eac9026983acb28efb248d89964a3abd3f31a4f063350f04",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:23c001315f5bed3a104f1dc573f1d482a8565e95117d44716534e8d31d2b227e",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Speech to Text — Cookies",
+    "description": "The few cookies Speech to Text sets, what each one does, how long each lasts, and how to refuse them.",
+    "index": true,
+    "canonical": "/cookies/",
+    "navLabel": "Speech to Text — Cookies",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "611d8f5daea879321521ea73cb197c07f1db946e3dce6ccfb61a4a97f7159dc6",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:bdd5dbf92bcb406f835eea59e3e0b2c4cc06d8ae0fd2d9fd0e00c51aaf8d745f",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Speech to Text — Refunds",
+    "description": "Cancel a subscription anytime and keep your minutes to the end of the paid period. How refund requests work.",
+    "index": true,
+    "canonical": "/refund/",
+    "navLabel": "Speech to Text — Refunds",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "bcb0a42ec71091ffc679439e3140dba3be4e5276a5adc1a49cc8d1b2382bca01",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:7419efef1e39a719b2255f21bb11d63b4433c01140a52f26dd04193e468efef1",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-11"
+  }
+],
+  "nav": [
+  {
+    "label": "Home",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  },
+  {
+    "label": "Transcribe",
+    "href": "/transcribe/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#f6f5f1",
+  "surface": "#ffffff",
+  "text": "#1a1916",
+  "accent": "#c0392b",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "One reading line: the tool card is the page's protagonist on",
+  "navigationModel": "A flat header — square mark and wordmark left, the four job",
+  "heroComposition": "Headline and one sentence on the paper ground, then one larg",
+  "radiusFamily": "Small and machined: 6px on controls and form fields, 10px on",
+  "buttonGeometry": "Flat rectangles at least 48px tall with 6px corners; the pri",
+  "surfaceTreatment": "Flat fills one tone step apart — paper ground, white tool ca",
+  "backgroundTexture": "None; the only recurring mark is the record light beside the",
+  "dataDisplay": "The transcript is a live document: streaming text in a borde",
+  "iconLanguage": "Almost none: a mic drawn as simple geometry inside the prima",
+  "sectionSequence": [
+    "hero-the-headline-one-sentence-and-the-tool-card",
+    "how-it-works-the-steps-this-visitor-follows-beside-the-honest-limits",
+    "limitations-or-limits-what-the-lane-does-not-do-said-once",
+    "start-action-one-action-in-the-tool-s-own-verb-back-to-the-tool",
+    "faq-the-questions-that-remain-late-on-the-page"
+  ],
+  "density": "compact",
+  "motion": "subtle",
+  "motionMotifs": [
+    "The record light pulses once a second while the mic listens",
+    "Transcript text enters word by word with a short fade on the",
+    "The copy action flips to a check for a moment, then back"
+  ],
+  "typeScale": 1.25,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 78,
+  "maxWidth": 880,
+  "colors": {
+    "background": "#f6f5f1",
+    "surface": "#ffffff",
+    "text": "#1a1916",
+    "accent": "#c0392b",
+    "secondary": "#6b675f",
+    "gradient": {
+      "angle": 195,
+      "from": "#f0ded9",
+      "to": "#e6bdb6"
+    },
+    "font": "'Public Sans', ui-sans-serif, system-ui, sans-serif",
+    "headingFont": "'Big Shoulders Display', ui-sans-serif, system-ui, sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "The frozen h1 at display size and one sentence of lede; neve",
+    "tool": "One bounded white card; inside it the input, the primary act",
+    "cards": "Plain blocks on the ground — a heading and short text, no ic",
+    "faq": "Questions in the medium heading weight, answers in body text",
+    "footer": "An ink band with the site's links in three groups and one li",
+    "table": "One rule under the header row and one under each row; figure"
+  },
+  "aestheticDirection": "the live transcript page",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.1,
+      "section": 1.3
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.4,
+      "distance": 1.5,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Speak, and it's already typed.",
+    "lede": "Press the mic, speak, and live text streams into an editable box you can correct and copy in one click — free, in your browser, no signup."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "hero",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "dictation card: one solid red mic action, the live transcrip",
+                "emphasis": "lead",
+                "capability": "free-dictation"
+              },
+              {
+                "type": "actions",
+                "variant": "quiet link row",
+                "label": "Transcribe a file"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "steps",
+                "source": "how-it-works",
+                "emphasis": "normal"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "cards",
+                "source": "limitations",
+                "emphasis": "quiet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "actions",
+                "variant": "one closing action in the tool's own verb",
+                "source": "start-here",
+                "label": "Dictate now"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "faq"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/transcribe/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "tool",
+                  "variant": "transcription card: a bordered drop zone with a Choose file",
+                  "emphasis": "lead",
+                  "capability": "file-transcription"
+                },
+                {
+                  "type": "actions",
+                  "variant": "quiet link row",
+                  "label": "See plans"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "steps",
+                  "source": "how-it-works"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "source": "limits",
+                  "emphasis": "quiet"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "actions",
+                  "variant": "one closing action in the tool's own verb",
+                  "source": "start-transcribing",
+                  "label": "Transcribe a file now"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "one-line pricing headline with the monthly/yearly billing to",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "four plan cards side by side — Free, Pro highlighted in the",
+                  "source": "plans"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "table",
+                  "variant": "what separates the plans, with the recommended column tinted",
+                  "source": "comparison"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "trust",
+                  "emphasis": "quiet"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "actions",
+                  "variant": "one primary Send action",
+                  "label": "Send message"
+                },
+                {
+                  "type": "alert",
+                  "variant": "info",
+                  "label": "The status line says whether the message was sent."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "cards",
+                  "source": "what-to-write"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "cards",
+                  "source": "cannot-help",
+                  "emphasis": "quiet"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "free-lane"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "cloud-lane"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "messages"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "cookies-note",
+                  "emphasis": "quiet"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "free-lane"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "paid-lane"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "acceptable-use"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "independence",
+                  "emphasis": "quiet"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "cards",
+                  "source": "what-we-set"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "refusing",
+                  "emphasis": "quiet"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "cancelling"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "asking"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "limits",
+                  "emphasis": "quiet"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "tool",
+                  "variant": "dictation card: one solid red mic action, the live transcrip",
+                  "emphasis": "lead",
+                  "capability": "free-dictation"
+                },
+                {
+                  "type": "actions",
+                  "variant": "quiet link row",
+                  "label": "Transcribe a file"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "steps",
+                  "source": "how-it-works",
+                  "emphasis": "normal"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "source": "limitations",
+                  "emphasis": "quiet"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "actions",
+                  "variant": "one closing action in the tool's own verb",
+                  "source": "start-here",
+                  "label": "Dictate now"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "free-dictation",
+    "title": "Live dictation",
+    "jtbd": "Free dictation: the visitor presses the mic, speaks, and live text streams into an editable box they correct and copy in one click — no signup, no upload, audio handled by the browser engine.",
+    "inputs": [
+      {
+        "id": "retain",
+        "kind": "select",
+        "label": "Keep this visit's transcript",
+        "options": [
+          {
+            "value": "fresh",
+            "label": "Start fresh each visit"
+          },
+          {
+            "value": "keep",
+            "label": "Keep it in this browser"
+          }
+        ]
+      }
+    ],
+    "output": {
+      "label": "Editable transcript",
+      "description": "Live text streaming into a bordered, editable box with the small red record light at its corner; a Copy action puts the finished text on the clipboard in one click; while listening the mic action read"
+    },
+    "acceptance": [
+      {
+        "id": "listen",
+        "given": {},
+        "expect": [],
+        "actions": [
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "assert-attr",
+            "target": "[data-tool]",
+            "attr": "data-state",
+            "equals": "listening"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-mic]",
+            "contains": "Stop"
+          },
+          {
+            "do": "assert-attr",
+            "target": "[data-record-light]",
+            "attr": "aria-hidden",
+            "equals": "false"
+          }
+        ]
+      },
+      {
+        "id": "edit-and-copy",
+        "given": {},
+        "expect": [],
+        "actions": [
+          {
+            "do": "type",
+            "target": "[data-tool-output]",
+            "text": "Hello world"
+          },
+          {
+            "do": "click",
+            "target": "[data-copy]"
+          },
+          {
+            "do": "assert-attr",
+            "target": "[data-copy]",
+            "attr": "data-state",
+            "equals": "copied"
+          }
+        ]
+      },
+      {
+        "id": "retain-keeps",
+        "given": {
+          "retain": "keep"
+        },
+        "expect": [],
+        "actions": [
+          {
+            "do": "type",
+            "target": "[data-tool-output]",
+            "text": "Keep this sentence"
+          },
+          {
+            "do": "select",
+            "target": "[data-retain]",
+            "value": "keep"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-retain-note]",
+            "contains": "browser"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Audio is handled by the visitor's browser speech engine; nothing is uploaded and no account is needed. The optional retain toggle stores the finished transcript in the visitor's own browser storage on"
+  },
+  {
+    "id": "file-transcription",
+    "title": "File transcription",
+    "jtbd": "File transcription: the visitor uploads an audio or video file; the site backend transcribes it with OpenAI Whisper on the owner's key and returns editable text, keeping the upload at most 7 days unless switched off.",
+    "inputs": [
+      {
+        "id": "file",
+        "kind": "file",
+        "label": "Audio or video file",
+        "required": true,
+        "typical": {
+          "kind": "speech",
+          "profile": "an MP3 or M4A interview or lecture, 5-60 minutes, 5-200 MB"
+        }
+      },
+      {
+        "id": "retain",
+        "kind": "select",
+        "label": "Keep the upload",
+        "options": [
+          {
+            "value": "7days",
+            "label": "Keep it at most 7 days"
+          },
+          {
+            "value": "delete",
+            "label": "Delete it when the job is done"
+          }
+        ]
+      }
+    ],
+    "output": {
+      "label": "Editable transcript with timestamps",
+      "description": "A transcript the visitor can jump to by timestamp, correct and copy in one click; with no cloud minutes the tool shows its honest paid-state message 'This needs cloud minutes — see the plans' and link"
+    },
+    "acceptance": [
+      {
+        "id": "upload-names-file",
+        "given": {},
+        "expect": [],
+        "actions": [
+          {
+            "do": "upload",
+            "target": "file",
+            "fixture": "music-wav"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-file-row]",
+            "contains": "shipsite-test-music.wav"
+          }
+        ]
+      },
+      {
+        "id": "needs-minutes",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "cloud minutes"
+          }
+        ],
+        "actions": [
+          {
+            "do": "upload",
+            "target": "file",
+            "fixture": "music-wav"
+          },
+          {
+            "do": "wait",
+            "ms": 300
+          }
+        ],
+        "expectedState": "error"
+      },
+      {
+        "id": "retain-choice",
+        "given": {
+          "retain": "delete"
+        },
+        "expect": [],
+        "actions": [
+          {
+            "do": "select",
+            "target": "[data-retain]",
+            "value": "delete"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-retain-note]",
+            "contains": "delete"
+          }
+        ]
+      }
+    ],
+    "execution": "server",
+    "privacy": "upload-ephemeral",
+    "privacyNote": "The uploaded file goes to the site's server, which transcribes it with OpenAI Whisper on the owner's key, and keeps it at most 7 days unless the visitor switches retention off; nothing else is stored"
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Free dictation: the visitor presses the mic, speaks, and live text streams into an editable box they correct and copy in one click — no signup, no upload, audio handled by the browser engine.","File transcription: the visitor uploads an audio or video file; the site backend transcribes it with OpenAI Whisper on the owner's key and returns editable text, keeping the upload at most 7 days unless switched off."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","live_payment_keys"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "6cef933748c243021b6b57280d76f1d5e5c1959ba544ba3640e70e0443c1ffdf",
+  "assetPlan": [
+  {
+    "path": "/images/transcribe-moment.png",
+    "subject": "A person speaking into a desk microphone while a notebook sits open beside them",
+    "purpose": "",
+    "alt": "A person speaking into a desk microphone with a notebook open nearby",
+    "source": "https://images.pexels.com/photos/4476136/pexels-photo-4476136.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/person-reading-a-book-4476136/",
+    "license": "pexels-license",
+    "attribution": "kaboompics via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/transcribe/",
+    "sectionId": "how-it-works",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Set as a wide editorial figure at the column's width in the how-it-works section, with the caption in small quiet type beneath it; the frame stays inside the si",
+    "caption": "A hand rests beside an open notebook while someone speaks into a desk microphone."
+  },
+  {
+    "path": "/images/entities/plan-sign-in.svg",
+    "subject": "Not needed",
+    "purpose": "",
+    "alt": "Not needed",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-sign-in",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-minutes-reset.svg",
+    "subject": "No count — dictation is free",
+    "purpose": "",
+    "alt": "No count — dictation is free",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-minutes-reset",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-cancel.svg",
+    "subject": "No plan to cancel",
+    "purpose": "",
+    "alt": "No plan to cancel",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-cancel",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#f6f5f1;--surface:#ffffff;--text:#1a1916;--accent:#c0392b;--on-accent:#ffffff;--secondary:#6b675f;--ink:#211f1b;--line:#d9d4c8;--radius:6px;--radius-card:10px;--font-heading:'Big Shoulders Display',ui-sans-serif,system-ui,sans-serif;--font-body:'Public Sans',ui-sans-serif,system-ui,sans-serif}html{color-scheme:light}body{background:var(--background);color:var(--text);font-family:var(--font-body);font-size:17px;line-height:1.6}h1,h2,h3,h4{font-family:var(--font-heading);font-weight:700;letter-spacing:-0.01em;line-height:1.05;text-wrap:balance}button,input,select,textarea{font:inherit;color:inherit}.ss-tool{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-card)}.ss-mic{background:var(--accent);color:var(--on-accent);border:none;border-radius:var(--radius);min-height:48px;font-weight:600}.ss-mic:hover{background:#a93225}.ss-mic:active{background:#8e2b20}.ss-mic:focus-visible,.ss-secondary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.ss-drop:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.ss-mic[aria-disabled='true'],.ss-copy[aria-disabled='true']{opacity:.55}.ss-secondary{background:transparent;border:1px solid var(--line);border-radius:var(--radius);min-height:44px}.ss-secondary:hover{border-color:var(--text)}.ss-output{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);min-height:160px;resize:vertical}.record-light{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--line);vertical-align:middle}.record-light.is-live{background:var(--accent);animation:record-pulse 1s steps(1) infinite}@keyframes record-pulse{0%,100%{opacity:1}50%{opacity:.35}}[data-state='listening'] .record-light{background:var(--accent)}.ss-copy[data-state='copied']{background:var(--ink);color:var(--surface)}.ss-drop{border:1px dashed var(--line);border-radius:var(--radius);background:var(--surface)}.ss-drop.is-over{border-color:var(--accent);border-style:solid}.ss-link{color:var(--text);text-decoration:underline;text-underline-offset:3px}.ss-link:hover{color:var(--accent)}@media (prefers-reduced-motion:reduce){.record-light.is-live{animation:none}*{transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "free-dictation",
+    "file-transcription"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;700&display=swap"],
+  "ogImage": "/images/transcribe-moment.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Transcribe",
+        "href": "/transcribe/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refunds",
+        "href": "/refund/"
+      }
+    ]
+  },
+  {
+    "title": "Support",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  }
+],
+  "footerNote": "Speech to Text is an independent site run by its owner — not affiliated with, sponsored by or endorsed by Otter, Notta, Tactiq or any other product named on this site. Free dictation runs on your device and uploads nothing; cloud transcription keeps uploads at most 7 days."
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Speech to Text — Refunds",
+  "description": "Cancel a subscription anytime and keep your minutes to the end of the paid period. How refund requests work.",
+  "h1": "Refunds at Speech to Text",
+  "heroText": "Subscriptions cancel anytime, and your minutes stay until the end of the paid period you already paid for. The 120-minute pass has no renewal. Refund requests go through the [contact page](/contact/).",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cancelling",
+      "title": "Cancelling a subscription",
+      "body": "Cancel a subscription anytime from your account. Your paid minutes stay until the end of the paid period — cancelling mid-cycle does not take them away early. The pass simply ends after its 31 days."
+    },
+    {
+      "id": "asking",
+      "title": "Asking for a refund",
+      "body": "Write through the [contact form](/contact/) and say which charge, which plan, and what went wrong. A refund for a charge that should not have happened is looked at one message at a time; nothing is credited automatically."
+    },
+    {
+      "id": "limits",
+      "title": "What a refund cannot do",
+      "body": "This site cannot refund minutes already used, change the prices on the [pricing page](/pricing/), or stretch a pass past its 31 days. What we can and cannot do with your data is on the [privacy page](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refunds at Speech to Text",
+    "url": "https://site.example/refund/"
+  }
+}

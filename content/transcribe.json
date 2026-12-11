@@ -1,0 +1,107 @@
+{
+  "title": "Transcribe Audio to Text — File & Video Transcription",
+  "description": "Upload an audio or video file and get an editable transcript with timestamps. Paid transcription minutes — no monthly subscription lock-in.",
+  "h1": "Transcribe Audio to Text",
+  "heroText": "Upload an audio or video file and get an editable transcript with timestamps. This is audio to text for files. Transcription runs on paid cloud minutes — there are no free minutes, and you sign in when you buy.",
+  "ctas": [
+    {
+      "label": "Transcribe a file",
+      "href": "/transcribe/",
+      "primary": true
+    },
+    {
+      "label": "See plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How file transcription works",
+      "body": "You upload an audio or video file; the site transcribes it on a cloud model and returns editable text with timestamps you can search.",
+      "steps": [
+        {
+          "title": "Upload the file",
+          "body": "Choose an audio or video file. The upload goes to the site's server for transcription."
+        },
+        {
+          "title": "Transcribe",
+          "body": "A stronger cloud model turns the file into text with timestamps you can jump to."
+        },
+        {
+          "title": "Edit and copy",
+          "body": "Correct names and numbers, then copy the transcript in one click and paste it where you need it."
+        },
+        {
+          "title": "Keep or delete",
+          "body": "Your upload is kept at most 7 days, then deleted."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What file transcription costs and covers",
+      "body": "File transcription is paid audio transcription only. There are no free cloud minutes on any plan.",
+      "items": [
+        {
+          "title": "No free minutes",
+          "body": "Cloud transcription minutes are sold on paid plans. The free tool is live dictation only."
+        },
+        {
+          "title": "Sign in when you buy",
+          "body": "Buying a plan signs you in. There is no free account for file transcription."
+        },
+        {
+          "title": "Long files",
+          "body": "Long recordings use a stronger cloud model for speed and accuracy."
+        },
+        {
+          "title": "What it does not do",
+          "body": "No meeting-bot integrations, no developer API, no human transcription service."
+        }
+      ]
+    },
+    {
+      "id": "start-transcribing",
+      "title": "Transcribe a file",
+      "body": "Upload your file and get editable text with timestamps."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much does file transcription cost?",
+      "answer": "Cloud minutes are sold on paid plans — see [plans and pricing](/pricing/) for current prices and minute allowances. Otter, Notta and Tactiq also sell transcription minutes as of 2 Dec 2026: [Otter.ai](https://otter.ai/pricing), [Notta](https://www.notta.ai/en/pricing), [Tactiq](https://tactiq.io/pricing)."
+    },
+    {
+      "question": "Do I need an account to transcribe a file?",
+      "answer": "Yes. File transcription is paid, so you sign in when you buy a plan. There is no free account for files."
+    },
+    {
+      "question": "What file formats can I upload?",
+      "answer": "Upload common audio and video files such as MP3, WAV, M4A and MP4. The tool returns editable text with timestamps."
+    },
+    {
+      "question": "Can I transcribe a meeting or podcast recording?",
+      "answer": "Yes — upload the recording and get searchable meeting notes and a transcript. For live dictation, use the free tool on the [home page](/)."
+    },
+    {
+      "question": "Who runs this site?",
+      "answer": "An independent site run by its owner. Questions go to the [contact page](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "#transcribe-audio-to-text",
+        "name": "Speech to Text — Transcribe Audio to Text",
+        "description": "Upload an audio or video file and get an editable transcript with timestamps, on paid cloud transcription minutes.",
+        "applicationCategory": "ProductivityApplication",
+        "operatingSystem": "Web",
+        "url": "https://site.example/"
+      }
+    ]
+  }
+}

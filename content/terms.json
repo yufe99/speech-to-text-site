@@ -1,0 +1,35 @@
+{
+  "title": "Speech to Text — Terms of Use",
+  "description": "How to use Speech to Text: free dictation on your device, paid cloud minutes for files, and what we ask of you.",
+  "h1": "Terms of use",
+  "heroText": "Speech to Text gives you two ways to work. Free live dictation runs on your device with no account. Paid cloud minutes turn audio and video files into text on the site's server. These terms say what each asks of you.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "free-lane",
+      "title": "The free tool",
+      "body": "The free dictation tool is yours with no sign-up: speak, correct, copy. It runs on your device, so the [privacy page](/privacy/) describes almost nothing being collected."
+    },
+    {
+      "id": "paid-lane",
+      "title": "Paid file transcription",
+      "body": "Paid minutes are sold on the plans on the [pricing page](/pricing/); sign-in comes with buying. Minutes reset each billing cycle, and when they run out the tool says so while the free tool keeps working."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "What we ask of you",
+      "body": "You own the rights to what you transcribe. Don't send recordings of other people without their leave, and don't use the tools where the law says no."
+    },
+    {
+      "id": "independence",
+      "title": "Who runs this site",
+      "body": "Speech to Text is an independent site run by its owner. It is not affiliated with, sponsored by or endorsed by any other product named anywhere on the site. Questions go through the [contact page](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of use",
+    "url": "https://site.example/terms/"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Speech to Text — Cookies",
+  "description": "The few cookies Speech to Text sets, what each one does, how long each lasts, and how to refuse them.",
+  "h1": "Cookies at Speech to Text",
+  "heroText": "Speech to Text sets a few cookies, and most of the site works without them. Here is each one, what it does, and how to say no.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-we-set",
+      "title": "What we set",
+      "body": "Three cookies, no more.",
+      "items": [
+        {
+          "title": "Sign-in cookie",
+          "body": "Keeps you signed in after you buy a plan, so checkout and your minutes work. It lasts as long as your browser keeps it."
+        },
+        {
+          "title": "Billing-view cookie",
+          "body": "Remembers whether you are looking at monthly or yearly prices on the [pricing page](/pricing/). It lasts as long as your browser keeps it."
+        },
+        {
+          "title": "None for dictation",
+          "body": "The free dictation tool sets no cookies; live transcription runs on your device."
+        }
+      ]
+    },
+    {
+      "id": "refusing",
+      "title": "How to refuse them",
+      "body": "Your browser can block every cookie. Dictation keeps working either way; checkout needs the sign-in cookie, so allow that one if you buy. The [privacy page](/privacy/) and [terms page](/terms/) cover the rest."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookies at Speech to Text",
+    "url": "https://site.example/cookies/"
+  }
+}

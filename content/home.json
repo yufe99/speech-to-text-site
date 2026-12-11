@@ -1,0 +1,103 @@
+{
+  "title": "Speech to Text — Free Voice Dictation Online",
+  "description": "Speak and get paste-ready text instantly — free dictation in your browser, no signup, no upload. Transcribe audio and video files with paid transcription minutes.",
+  "h1": "Speech to Text — Free Voice Dictation Online",
+  "heroText": "Press the mic, speak, and live text streams into an editable box you can correct and copy in one click. This is speech to text that runs in your browser — no signup, no upload, no account, and it is free.",
+  "ctas": [
+    {
+      "label": "Start dictating",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Transcribe a file",
+      "href": "/transcribe/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How voice dictation works here",
+      "body": "Dictation — voice typing — happens on your device, not on a server. Your browser handles the audio, so nothing is uploaded.",
+      "steps": [
+        {
+          "title": "Press the mic",
+          "body": "Allow mic access when the browser asks. There is no account, no email and no payment to start."
+        },
+        {
+          "title": "Speak",
+          "body": "Talk the way you would to a colleague. Text appears in the box while you speak, so errors are visible early."
+        },
+        {
+          "title": "Correct",
+          "body": "Fix names, numbers and punctuation in the editable box as you go, before you copy."
+        },
+        {
+          "title": "Copy",
+          "body": "Copy the finished text in one click and paste it into a document, email or note."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "What this free tool does not do",
+      "body": "The free tool is live dictation only. It has honest limits you should know before you speak.",
+      "items": [
+        {
+          "title": "No file transcription on the free tier",
+          "body": "Uploading an audio or video file is a paid job. The free tool transcribes what you say live, not files. See the [transcribe tool](/transcribe/)."
+        },
+        {
+          "title": "No upload on the free tier",
+          "body": "Your audio stays on your device. Nothing is sent to a server for free dictation."
+        },
+        {
+          "title": "No accuracy or speed promise",
+          "body": "Dictation quality depends on your browser engine and your mic. We do not promise a fixed accuracy or a fixed speed."
+        }
+      ]
+    },
+    {
+      "id": "start-here",
+      "title": "Start dictating",
+      "body": "Ready when you are — press the mic and speak; your first sentence is free."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Which browsers support voice dictation?",
+      "answer": "Chrome, Edge and Safari support live dictation through the browser's speech engine, as [MDN's Web Speech API guide](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API) documents; Windows 11 voice typing works through the same engines, per [Microsoft's voice typing guide](https://support.microsoft.com/en-us/accessibility/windows/use-voice-typing-to-talk-instead-of-type-on-your-pc). Firefox and some older engines may not, so test before a long session."
+    },
+    {
+      "question": "Where does my audio go?",
+      "answer": "Nowhere. On the free tool your audio stays on your device and is never uploaded. Nothing leaves your browser."
+    },
+    {
+      "question": "Can I transcribe a file here?",
+      "answer": "File transcription is the paid tool, not the free dictation. Upload a file on the [transcribe page](/transcribe/) and get editable text with timestamps."
+    },
+    {
+      "question": "Is the free tool really free?",
+      "answer": "Yes. Live dictation is free with no account needed. File transcription is a paid job — see [plans and pricing](/pricing/)."
+    },
+    {
+      "question": "Who runs this site?",
+      "answer": "An independent site run by its owner. Questions go to the [contact page](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "#speech-to-text",
+        "name": "Speech to Text",
+        "description": "Free voice dictation online — speak and get paste-ready text in your browser, no signup, no upload.",
+        "applicationCategory": "ProductivityApplication",
+        "operatingSystem": "Web",
+        "url": "https://site.example/"
+      }
+    ]
+  }
+}

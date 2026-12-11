@@ -1,0 +1,10 @@
+{
+  "available": [
+    "/images/transcribe-moment.png",
+    "/images/vision-manifest.json",
+    "/images/entities/plan-sign-in.svg",
+    "/images/entities/plan-minutes-reset.svg",
+    "/images/entities/plan-cancel.svg"
+  ],
+  "missing": []
+}

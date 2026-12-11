@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-11T05:10:06.271Z",
+  "assets": {
+    "/images/transcribe-moment.png": {
+      "path": "/images/transcribe-moment.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "A person speaks into a desk microphone while an open notebook sits beside them on the desk.",
+      "subjectTags": [
+        "person speaking",
+        "microphone",
+        "notebook",
+        "desk",
+        "recording setup",
+        "workspace"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 80,
+      "suitableRoles": [
+        "decorative-texture"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-11T05:10:06.271Z",
+      "sourceEtag": "0e1f8893b649740fe3294ddf2f6d1027"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-11T05:10:06.271Z"
+  }
+}
