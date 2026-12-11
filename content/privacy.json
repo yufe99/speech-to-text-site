@@ -16,6 +16,11 @@
       "body": "Each cloud minute sends your uploaded file to the site's server, which returns editable text. Uploads are kept at most 7 days unless you switch that off; nothing else is stored from the job itself."
     },
     {
+      "id": "your-files",
+      "title": "Your files",
+      "body": "Files processed in the cloud are uploaded to the operator's own storage. The switch beside the upload control is yours: keep the upload at most 7 days, or delete it when the job is done. Signed-in visitors can export and delete their transcripts from their account."
+    },
+    {
       "id": "messages",
       "title": "Messages and deletion requests",
       "body": "The contact form stores what you write so we can answer you. A deletion request reaches the same person who runs the site — write through the [contact page](/contact/) and say which data and what you want done."
@@ -30,6 +35,6 @@
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Privacy at Speech to Text",
-    "url": "https://site.example/privacy/"
+    "dateModified": "2026-12-11"
   }
 }

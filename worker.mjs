@@ -156,8 +156,17 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
+import { handleApi } from "./backend/router.mjs";
+
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
+    // The site's /api routes (sign-in, payments, contact, transcription) are
+    // answered by backend/router.mjs before the static asset layer runs, so
+    // API answers never pass through the page/redirect machinery.
+    const requestUrl = new URL(request.url);
+    if (requestUrl.pathname.startsWith("/api/")) {
+      return handleApi(request, env, ctx);
+    }
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const response = await env.ASSETS.fetch(request);

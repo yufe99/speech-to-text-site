@@ -7,10 +7,7 @@
     {
       "label": "Start Pro",
       "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "pro",
-      "provider": "stripe"
+      "primary": true
     },
     {
       "label": "Try free dictation",
@@ -20,34 +17,22 @@
     {
       "label": "Start Pro yearly",
       "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro-yearly",
-      "provider": "stripe"
+      "primary": false
     },
     {
       "label": "Start Studio",
       "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "studio",
-      "provider": "stripe"
+      "primary": false
     },
     {
       "label": "Start Studio yearly",
       "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "studio-yearly",
-      "provider": "stripe"
+      "primary": false
     },
     {
       "label": "Buy the 120-minute pass",
       "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "120-minute-pass",
-      "provider": "stripe"
+      "primary": false
     },
     {
       "label": "Start free dictation",

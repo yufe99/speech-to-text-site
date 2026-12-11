@@ -21,6 +21,7 @@ binding = "CF_VERSION_METADATA"
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-d4c9cedc92dcb4b6270e73a1-spe.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_d4c9cedc92dcb4b6270e73a1"
 
 [env.preview]
 name = "shipsite-site-prj-d4c9cedc92dcb4b6270e73a1-spe-preview"
@@ -41,6 +42,16 @@ binding = "CF_VERSION_METADATA"
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-d4c9cedc92dcb4b6270e73a1-spe.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "prj_d4c9cedc92dcb4b6270e73a1"
+PAYMENT_ENVIRONMENT = "test"
+
+# The site's own bucket for uploads, sessions, contacts, orders and the
+# minute ledger. The account's D1 limit is reached (wrangler refuses a new
+# database), so the backend contract's D1 tables live here as JSON
+# documents instead (backend/store.mjs).
+[[env.preview.r2_buckets]]
+binding = "STORE"
+bucket_name = "speech-to-text-uploads-preview"
 
 [env.production]
 name = "shipsite-site-prj-d4c9cedc92dcb4b6270e73a1-spe"
@@ -61,3 +72,9 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-d4c9cedc92dcb4b6270e73a1-spe.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_d4c9cedc92dcb4b6270e73a1"
+PAYMENT_ENVIRONMENT = "live"
+
+[[env.production.r2_buckets]]
+binding = "STORE"
+bucket_name = "speech-to-text-uploads-production"
